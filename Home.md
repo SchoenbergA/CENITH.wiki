@@ -1,21 +1,5 @@
----
-title: "CENITH - tutorial"
-author: "Andreas Schönberg"
-date: "`r Sys.Date()`"
-output:
-  rmarkdown::html_vignette:
-    toc: true
-  theme: united
 
-vignette: >
-  %\VignetteIndexEntry{CENITH_tutorial}
-  %\VignetteEngine{knitr::rmarkdown}
-  %\VignetteEncoding{UTF-8}
----
-
-```{r setup, echo=FALSE}
-knitr::opts_chunk$set(fig.width = 5)
-```
+# CENITH Segmentation Tool
 ## Introduction
 
 ### Background and Motivation
